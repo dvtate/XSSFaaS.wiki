@@ -10,12 +10,12 @@ Welcome to the XSSaaS wiki!
 Create an account via the [signup page](https://xss.bodge.dev/portal/signup.html) and [log in](https://xss.bodge.dev/portal/login.html)
 ## 2. Create function
 From [the portal](https://xss.bodge.dev/portal/index.html) click on the [add function](https://xss.bodge.dev/portal/create_function.html) button.
-### Fill in the required information
+### 3. Fill in the required information
   - Name and description can be any values that make it easy for you to remember the function
   - **Use only workers associated with this account** makes the function private to increase security
   - **Avoid reusing workers** may be useful if you are attempting to avoid IP ratelimits
   - Additional filters/policies are available upon request
-### Upload all assets
+### 4. Upload all assets
 You must upload a file named `index.js` with a callable default export. For example:
 ```js
 /**
@@ -32,7 +32,7 @@ You can add more assets and `import()` their relative paths.
 
 Feel free to check out [TypeScript demo](https://github.com/dvtate/XSSaaS/blob/master/demo/index.ts).
 
-### Submit
+### 5. Submit
 Once you submit you can see the management page which has instructions for how to call the function.
 
 ## Calling a Function
