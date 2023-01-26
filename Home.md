@@ -45,7 +45,6 @@ Each function has it's own manage page which can be found by clicking on the man
 await fetch('https://xss.software/api/work/task/<function_id>?key=<auth_token>', {
     method: 'POST',
     body: '["abc", 123, true, false]',
-    headers: { 'Content-Type': 'application/json' },
 });
 ```
 
