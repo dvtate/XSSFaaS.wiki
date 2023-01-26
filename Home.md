@@ -42,9 +42,10 @@ Once you submit you can see the management page which has instructions for how t
 ### Function Management Page
 Each function has it's own manage page which can be found by clicking on the manage button from [the portal](https://xss.software/portal). This page has a section titled "Call Function" with instructions on how to call your function. This is done by sending an HTTP POST request to the provided url with any additional argument data being provided by the request's body. For example this could be done by the following JavaScript code.
 ```js
-await fetch('https://xssaas.com/api/work/task/<function_id>?key=<auth_token>', {
+await fetch('https://xss.software/api/work/task/<function_id>?key=<auth_token>', {
     method: 'POST',
     body: '["abc", 123, true, false]',
+    headers: { 'Content-Type': 'application/json' },
 });
 ```
 
