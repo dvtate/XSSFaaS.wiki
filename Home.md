@@ -42,11 +42,13 @@ Once you submit you can see the management page which has instructions for how t
 ### Function Management Page
 Each function has it's own manage page which can be found by clicking on the manage button from [the portal](https://xss.software/portal). This page has a section titled "Call Function" with instructions on how to call your function. This is done by sending an HTTP POST request to the provided url with any additional argument data being provided by the request's body. For example this could be done by the following JavaScript code.
 ```js
-await fetch('https://xss.software/api/work/task/<function_id>?key=<auth_token>', {
+fetch('https://xss.software/api/work/task/<function_id>?key=<auth_token>', {
     method: 'POST',
-    body: '["abc", 123, true, false]',
+    body: '<here goes some additional data that gets passed to the function>',
 });
 ```
+- The mime type for the body will be interpreted as text/plain. Please encode accordingly.
+
 
 # Running Functions
 ## Worker page
@@ -64,5 +66,5 @@ The following can be added to the url to change the worker behavior. This makes 
 ## Embedded Workers
 An embeddable sdk is in the works, thus allowing you to add workers to your websites.
 
-# Additional Tips and Tricks
+# Additional documentation
 See tsdoc comments and code.
