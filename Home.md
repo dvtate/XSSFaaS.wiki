@@ -29,7 +29,7 @@ export default async function (arg, utils) {
 }
 ```
 - The `arg` parameter is a string containing data provided by the caller.
-- The `utils` parameter is an object containing some relevant tools ([see inline documentation for class TaskUtils](https://github.com/dvtate/XSSFaaS/blob/master/frontend/src/worker/index.worker.ts#L47)).
+- The `utils` parameter is an object containing some relevant tools ([see inline documentation for class TaskUtils](https://github.com/dvtate/XSSFaaS/blob/master/frontend/src/worker/taskutils.ts)).
 - You can add more assets and `import()` their relative paths.
 
 
